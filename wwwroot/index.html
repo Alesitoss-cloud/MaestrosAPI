@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema Gestión de Maestros</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 🔰 BANNER -->
+    <header class="banner">
+        Sistema Gestión de Maestros
+    </header>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div id="vistaLista">
+
+        <!-- 🔍 BUSCADOR -->
+        <div class="buscador">
+            <input type="text" id="busqueda" placeholder="Nombre o matrícula">
+
+            <div class="botones">
+                <button onclick="cargar()">Ver todos</button>
+                <button onclick="buscar()">Ver maestro</button>
+                <button onclick="mostrarAgregar()">Agregar Maestro</button>
+                <button onclick="mostrarEditar()">Editar Maestro</button>
+                <button onclick="eliminarSeleccionado()">Eliminar Maestro</button>
+            </div>
+        </div>
+
+        <!-- 📋 TARJETAS (AHORA SÍ ABAJO) -->
+        <div id="contenedor"></div>
+    </div>
+
+    <!-- 🟢 VISTA AGREGAR -->
+    <div id="vistaAgregar" style="display:none;">
+        <div class="formulario">
+            <h2>Agregar Maestro</h2>
+
+            <input id="a_nombre" placeholder="Nombre">
+            <input id="a_apellidoP" placeholder="Apellido P">
+            <input id="a_apellidoM" placeholder="Apellido M">
+            <input id="a_matricula" placeholder="Matrícula">
+            <input id="a_materia" placeholder="Materia">
+            <input id="a_salon" placeholder="Salón">
+            <input id="a_correo" placeholder="Correo">
+            <input id="a_telefono" placeholder="Teléfono">
+            <input id="a_direccion" placeholder="Dirección">
+
+            <div class="acciones">
+                <button onclick="guardarNuevo()">Guardar</button>
+                <button onclick="volver()">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 🟡 VISTA EDITAR -->
+    <div id="vistaEditar" style="display:none;">
+        <div class="formulario">
+            <h2>Editar Maestro</h2>
+
+            <input id="e_nombre">
+            <input id="e_apellidoP">
+            <input id="e_apellidoM">
+            <input id="e_matricula">
+            <input id="e_materia">
+            <input id="e_salon">
+            <input id="e_correo">
+            <input id="e_telefono">
+            <input id="e_direccion">
+
+            <div class="acciones">
+                <button onclick="guardarEdicion()">Guardar</button>
+                <button onclick="volver()">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ⚙️ SCRIPT SIEMPRE AL FINAL -->
+    <script src="script.js"></script>
+
+</body>
+</html>
